@@ -16,26 +16,27 @@ Looking for opportunities in Go, Typescript, React & DevOps.
 
 ## Experience
 
-### Readly AB (12.2022 - currently)
+### Readly AB (12.2022 - 31.12.2025) Lead Software Developer (contractor via Nexer)
 
-I am lead developer of a small team of Golang and Ruby developers. The team maintains few microservices related to crucial part of the system - payments and subscriptions.
+I was lead developer of a small team of Golang and Ruby developers. The team maintains few microservices related to crucial part of the system - payments and subscriptions.
 \
-Tech stack: AWS (ECS, SQS, EventBridge), Datadog, Go, MongoDB, Ruby on Rails
+Tech stack: Go, Ruby, Ruby on Rails, MongoDB AWS (ECS, SQS, EventBridge), Datadog
 
 Tools used: Linux, (bash, grep, openssh, tmux), Bugsnag, Datadog, Docker, Git, Gitlab, Neovim, Postman
 
 ---
 
-### Emphie Solutions (05.2021 - 11.2022) - Lead Software Developer
+### Emphie Solutions (05.2021 - 04.2026) - Lead Software Developer
 
-I was team leader / senior developer participating in various projects as well as internal Chessgrow.com development.
+I was senior developer participating in various projects as well as internal Chessgrow.com development. Each project was ~4-12 months long.
 
-* Chessgrow - Development of redesigned chessboard for Chessgrow puzzle sets.                                                                                                                              
-* Callstream - Project to design call center flows and manage users, numbers and other information. **Tech stack**: Angular, NodeJS, Bootstrap, AWS Cognito, OAuth                                    
-* Del'Art - NFT market for physical art based on ethereum blockchain and custom smart-contracts. **Tech stack**: React, Web3, Metamask, Solidity, NodeJS, Hasura, GraphQL, TailwindCSS, Bootstrap4 
-* Brandtech.io - Marketing platform SaaS to track revenue of certain marketing campaing assets. **Tech stack**: React, Solidity, NodeJS, OpenAPI, TailwindCSS                                          
+* Chessgrow - Development of redesigned chessboard for Chessgrow puzzle sets.
+* Callstream - Project to design call center flows and manage users, numbers and other information. **Tech stack**: Angular, NodeJS, Bootstrap, AWS Cognito, OAuth
+* Del'Art - NFT market for physical art based on ethereum blockchain and custom smart-contracts. **Tech stack**: React, Web3, Metamask, Solidity, NodeJS, Hasura, GraphQL, TailwindCSS, Bootstrap4
+* Brandtech.io - Marketing platform SaaS to track revenue of certain marketing campaing assets. **Tech stack**: React, Solidity, NodeJS, OpenAPI, TailwindCSS
+* Symitri - Web commercials platform, anonymizing user data from the end clients. **Tech stack**: Go, Postgres
 
-Tools used: JetBrains Webstorm, Neovim, Git, Docker
+Tools used: Neovim, Git, Docker
 
 ---
 
@@ -44,7 +45,7 @@ Tools used: JetBrains Webstorm, Neovim, Git, Docker
 I was deputy line manager of a small team of 5 devops. I was also a developer of web applications in Angular and .NET REST API for the Software Infrastructure team at AMD.\
 \
 Tools used: Visual Studio 2019, Resharper, Jetbrains Rider, Jetbrains Webstorm, Git, Postman\
-Tech stack: .NET Core 2.1, Entity Framework Core, Angular 11, d3.js, Open ID Connect, IIS, sshd, Github Actions, Jenkins, Swagger
+Tech stack: .NET Core 2.1, .NET Core 3.1, Entity Framework Core, Angular 11, d3.js, OAuth, OIDC, IIS, sshd, Github Actions, Jenkins
 
 ---
 

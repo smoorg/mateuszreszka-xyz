@@ -1,5 +1,7 @@
 #!/bin/sh
 
+html_dir='~/public_html/mateuszreszka.xyz/'
+
 copy-nginx() {
     echo "Copy NGINX config..."
     rsync -rvz --no-owner nginx $host:/etc/nginx/sites-available/mateuszreszka.xyz
@@ -21,7 +23,7 @@ set -xe
 rm -fr public/
 hugo
 echo "Copy html page..."
-rsync -crvz --no-perms --delete public/ $host:/usr/local/www/nginx/mateuszreszka-xyz/html/
+rsync -crvz --no-perms --delete public/ $host:$html_dir
 
 #rm -fr public/
 #hugo --config config.gemini.yml
