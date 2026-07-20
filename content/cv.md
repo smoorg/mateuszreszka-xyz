@@ -16,6 +16,13 @@ Looking for opportunities in Go, Typescript, React & DevOps.
 
 ## Experience
 
+### Emphie Solutions (01.2026 - 04.2026) - Golang contractor
+Project for company Symitri. Web commercial platform, anonymizing user data from from the end clients (marketing agencies). 
+\
+Tech stack: Linux, Go, Postgres, Bash, Kafka, AgroCD, prometheus
+
+---
+
 ### Readly AB (12.2022 - 31.12.2025) Lead Software Developer (contractor via Nexer)
 
 I was lead developer of a small team of Golang and Ruby developers. The team maintains few microservices related to crucial part of the system - payments and subscriptions.
@@ -26,7 +33,7 @@ Tools used: Linux, (bash, grep, openssh, tmux), Bugsnag, Datadog, Docker, Git, G
 
 ---
 
-### Emphie Solutions (05.2021 - 04.2026) - Lead Software Developer
+### Emphie Solutions (05.2021 - 12.2022) - Lead Software Developer
 
 I was senior developer participating in various projects as well as internal Chessgrow.com development. Each project was ~4-12 months long.
 
@@ -34,7 +41,6 @@ I was senior developer participating in various projects as well as internal Che
 * Callstream - Project to design call center flows and manage users, numbers and other information. **Tech stack**: Angular, NodeJS, Bootstrap, AWS Cognito, OAuth
 * Del'Art - NFT market for physical art based on ethereum blockchain and custom smart-contracts. **Tech stack**: React, Web3, Metamask, Solidity, NodeJS, Hasura, GraphQL, TailwindCSS, Bootstrap4
 * Brandtech.io - Marketing platform SaaS to track revenue of certain marketing campaing assets. **Tech stack**: React, Solidity, NodeJS, OpenAPI, TailwindCSS
-* Symitri - Web commercials platform, anonymizing user data from the end clients. **Tech stack**: Go, Postgres
 
 Tools used: Neovim, Git, Docker
 
