@@ -11,6 +11,11 @@ author.email                =  'mateusz@mateuszreszka.xyz'
 theme_config.appearance     =  "black"
 theme_config.back_home_text =  "Home"
 
+[markup] 
+goldmark.parser.attribute.block =  true  # default is false
+renderer.unsafe =  true  # default is false
+highlight.style = "manni"  # default is monokai
+
 [outputFormats.RSS]
 baseName  =  "index"
 mediaType =  "application/rss+xml"
@@ -19,8 +24,3 @@ mediaType =  "application/rss+xml"
 home = [ "html", "rss"]
 page = [ "html" ]
 section = [ "html", "rss"] 
-
-[markup] 
-goldmark.parser.attribute.block =  true  # default is false
-renderer.unsafe =  true  # default is false
-highlight.style = "manni"  # default is monokai
