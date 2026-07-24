@@ -1,40 +1,26 @@
-baseURL: "https://mateuszreszka.xyz"
-languageCode: 'en-us'
-title: "Mateusz Reszka's Personal Blog"
-theme: "mr"
-copyright: "This work is not licensed."
+title        = "Mateusz Reszka's Personal Blog"
+copyright    = "This work is not licensed."
+baseURL      = "https://mateuszreszka.xyz"
+languageCode = "en-us"
+theme        = "mr"
+canonifyURLs =  true
 
-canonifyURLs: true
+[params]
+author.name                 =  'Mateusz Reszka'
+author.email                =  'mateusz@mateuszreszka.xyz'
+theme_config.appearance     =  "black"
+theme_config.back_home_text =  "Home"
 
-params:
-  author:
-    name: 'Mateusz Reszka'
-    email: 'mateusz@mateuszreszka.xyz'
-  theme_config:
-    appearance: "black"
-    back_home_text: "Home"
+[outputFormats.RSS]
+baseName  =  "index"
+mediaType =  "application/rss+xml"
 
-outputFormats:
-  RSS:
-    baseName: "index"
-    mediaType: "application/rss+xml"
+[outputs]
+home = [ "html", "rss"]
+page = [ "html" ]
+section = [ "html", "rss"] 
 
-outputs:
-  home: 
-    - html
-    - rss
-  page: 
-    - html
-  section: 
-    - html
-    - rss
-
-markup:
-  goldmark:
-    parser:
-      attribute:
-        block: true  # default is false
-    renderer:
-      unsafe: true  # default is false
-  highlight:
-    style: manni  # default is monokai
+[markup] 
+goldmark.parser.attribute.block =  true  # default is false
+renderer.unsafe =  true  # default is false
+highlight.style = "manni"  # default is monokai
