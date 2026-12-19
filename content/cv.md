@@ -16,7 +16,7 @@ Looking for opportunities in Go, Typescript, React & DevOps.
 
 ## Experience
 
-### Emphie Solutions (01.2026 - 04.2026) - Golang contractor
+### Symitri (01.2026 - 04.2026) Golang Software Engineer (contractor via Emphie Solutions) 
 Project for company Symitri. Web commercial platform, anonymizing user data from from the end clients (marketing agencies). 
 \
 Tech stack: Linux, Go, Postgres, Bash, Kafka, AgroCD, prometheus
@@ -28,7 +28,7 @@ Tech stack: Linux, Go, Postgres, Bash, Kafka, AgroCD, prometheus
 I was lead developer of a small team of Golang and Ruby developers. The team maintains few microservices related to crucial part of the system - payments and subscriptions.
 \
 Tech stack: Go, Ruby, Ruby on Rails, MongoDB AWS (ECS, SQS, EventBridge), Datadog
-
+\
 Tools used: Linux, (bash, grep, openssh, tmux), Bugsnag, Datadog, Docker, Git, Gitlab, Neovim, Postman
 
 ---
@@ -46,7 +46,7 @@ Tools used: Neovim, Git, Docker
 
 ---
 
-### Luxoft (07.2020 - 04.2021) - Line Manager & Full-Stack Engineer
+### AMD Canada (07.2020 - 04.2021) - Line Manager & Full-Stack Engineer (contractor via Luxoft)
 
 I was deputy line manager of a small team of 5 devops. I was also a developer of web applications in Angular and .NET REST API for the Software Infrastructure team at AMD.\
 \
