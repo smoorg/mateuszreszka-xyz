@@ -1,34 +1,38 @@
 #!/bin/sh
 
+host=$1
+[ -z "$1" ] && echo "missing host" && exit 1
+
+set -xe
+
 html_dir='~/public_html/mateuszreszka.xyz/'
+gemini_dir='~/public_gemini/mateuszreszka.xyz/'
 
 copy-nginx() {
     echo "Copy NGINX config..."
-    rsync -rvz --no-owner nginx $host:/etc/nginx/sites-available/mateuszreszka.xyz
+    rsync -rvz --no-owner nginx.conf $host:/etc/nginx/sites-available/mateuszreszka.xyz
     
     ssh debian@$host << EOF
 src=/usr/local/etc/nginx/sites-available/mateuszreszka.xyz
 dest=/usr/local/etc/nginx/sites-enabled/mateuszreszka.xyz
 if [ ! -f \$dest ]; then 
+    mkdir -p \$src
+    mkdir -p \$dest
     echo "Adding a new symlink..."
     ln -s \$src \$dest
 fi
 EOF
 }
 
-host=$1
-[ -z "$1" ] && echo "missing host" && exit 1
-
-set -xe
 rm -fr public/
-hugo
+make build
 echo "Copy html page..."
 rsync -crvz --no-perms --delete public/ $host:$html_dir
 
-#rm -fr public/
-#hugo --config config.gemini.yml
-#echo "Copy gemini page..."
-#rsync -crvz --no-perms --delete public/ $host:/var/gemini/
+rm -fr public/
+make build-gemini
+echo "Copy gemini page..."
+rsync -crvz --no-perms --delete public/ $host:$gemini_dir
 
 # needed just once
 [[ "$2" =~ "nginx" ]] && copy-nginx

@@ -1,16 +1,3 @@
-title        = "Mateusz Reszka's Personal Blog"
-copyright    = "This work is not licensed."
-baseURL      = "https://mateuszreszka.xyz"
-languageCode = "en-us"
-theme        = "mr"
-canonifyURLs =  true
-
-[params]
-author.name                 =  'Mateusz Reszka'
-author.email                =  'mateusz@mateuszreszka.xyz'
-theme_config.appearance     =  "black"
-theme_config.back_home_text =  "Home"
-
 [markup] 
 goldmark.parser.attribute.block =  true  # default is false
 renderer.unsafe =  true  # default is false
