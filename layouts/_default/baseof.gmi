@@ -1,23 +1,23 @@
 # {{ .Title | plainify }}
-{{ $content := .RawContent -}}
-{{ $content := $content | replaceRE `#### ` "### " -}}
-{{ $content := $content | replaceRE `<\!--(.+?)more(.+?)-->` "" -}}
-{{ $content := $content | replaceRE `\n- (.+?)` "\n$1" -}}
-{{ $content := $content | replaceRE `\n(\d+). (.+?)` "\n* $2" -}}
-{{ $content := $content | replaceRE `\[\^(.+?)\]:?` "" -}}
-{{ $content := $content | replaceRE `<br/??>` "\n" -}}
-{{ $content := $content | replaceRE `\[(.+?)\]\(https://(.+?)\)` "=> https://$2 $1" -}}
-{{ $content := $content | replaceRE `\[(.+?)\]\(mailto:(.+?)\)` "=> mailto:$2 $1" -}}
-{{ $content := $content | replaceRE `\[(.+?)\]\((.+?)\)` "=> $2/index.gmi $1 -" -}}
-{{ $content := $content | replaceRE `\=> (.+[A-z0-9])//(.+?)` "=> $1/$2" -}}
-{{ $content := $content | replaceRE `<a .*href="(.+?)".*>(.+?)</a>` "=> $1 $2" -}}
-{{ $content := $content | replaceRE `\sgemini://(\S*)` " [gemini://$1](gemini://$1)" -}}
-{{ $content := $content | replaceRE `{{ < youtube (.+?) >}}` "=> https://www.youtube.com/watch?v=$1 YouTube Video link to $1" -}}
-{{ $content := $content | replaceRE "([^`])<.*?>([^`])" "$1$2" -}}
-{{ $content := $content | replaceRE `\n\n!\[.*\]\((.+?) \"(.+?)\"\)` "" -}}
-{{ $content := $content | replaceRE `\n\n!\[.*]\((.+?)\)` "" -}}
-{{ $content := $content | replaceRE `\n!\[.*]\((.+?)\)` "" -}}
-{{ $content -}}
+{{ $c := .RawContent -}}
+{{ $c := $c | replaceRE `#### ` "### " -}}
+{{ $c := $c | replaceRE `<\!--(.+?)more(.+?)-->` "" -}}
+{{ $c := $c | replaceRE `\n- (.+?)` "\n$1" -}}
+{{ $c := $c | replaceRE `\n(\d+). (.+?)` "\n* $2" -}}
+{{ $c := $c | replaceRE `\[\^(.+?)\]:?` "" -}}
+{{ $c := $c | replaceRE `<br/??>` "\n" -}}
+{{ $c := $c | replaceRE `\[(.+?)\]\(https://(.+?)\)` "=> https://$2 $1" -}}
+{{ $c := $c | replaceRE `\[(.+?)\]\(mailto:(.+?)\)` "=> mailto:$2 $1" -}}
+{{ $c := $c | replaceRE `\[(.+?)\]\((.+?)\)` "=> $2/index.gmi $1 -" -}}
+{{ $c := $c | replaceRE `\=> (.+[A-z0-9])//(.+?)` "=> $1/$2" -}}
+{{ $c := $c | replaceRE `<a .*href="(.+?)".*>(.+?)</a>` "=> $1 $2" -}}
+{{ $c := $c | replaceRE `\sgemini://(\S*)` " [gemini://$1](gemini://$1)" -}}
+{{ $c := $c | replaceRE `{{ < youtube (.+?) >}}` "=> https://www.youtube.com/watch?v=$1 YouTube Video link to $1" -}}
+{{ $c := $c | replaceRE "([^`])<.*?>([^`])" "$1$2" -}}
+{{ $c := $c | replaceRE `\n\n!\[.*\]\((.+?) \"(.+?)\"\)` "" -}}
+{{ $c := $c | replaceRE `\n\n!\[.*]\((.+?)\)` "" -}}
+{{ $c := $c | replaceRE `\n!\[.*]\((.+?)\)` "" -}}
+{{ $c -}}
 {{ block "main" . }}
 {{ end }}
 {{ partial "footer.gmi" . }}
